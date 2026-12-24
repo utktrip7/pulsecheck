@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseCheck | Dashboard</title>
+    <link rel="stylesheet" href="styles/dashboard.css">
+</head>
+
+<body>
+    <header class="dashboard-header">
+        <div class="dashboard-navbar">
+            <div class="dashboard-logo">
+                <img src="logo.svg" alt="PulseCheck Logo"> <span>PulseCheck</span>
+            </div>
+            <div class="dashboard-profile">
+                <span class="dashboard-avatar">UN</span>
+                <span class="dashboard-username">UserName</span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="dashboard-summary">
+            <h2>Summary</h2>
+            <div class="dashboard-summary-cards">
+                <div class="dashboard-summary-card">
+                    <span class="dashboard-card-header">Total Websites <img src="website.png" alt="Website logo"></span>
+                    <p class="dashboard-card-value">6</p>
+                </div>
+                <div class="dashboard-summary-card">
+                    <span class="dashboard-card-header">Websites Up<img src="up.png" alt="Website up"></span>
+                    <p class="dashboard-card-value" style="color:green;">5</p>
+                </div>
+                <div class="dashboard-summary-card">
+                    <span class="dashboard-card-header">Websites Down <img src="down.png" alt="Website down"></span>
+                    <p class="dashboard-card-value" style="color: red;">1</p>
+                </div>
+                <div class="dashboard-summary-card">
+                    <span class="dashboard-card-header">Average Response Time <img src="logo.svg"
+                            alt="Website response time"></span>
+                    <p class="dashboard-card-value">
+                        148 <span>ms</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="dashboard-add">
+            <h2 class="dashboard-add-header">Add a Website</h2>
+            <p class="dashboard-add-subheader">Enter a website URL to start monitoring its uptime.</p>
+            <form class="dashboard-add-form">
+                <input type="url" placeholder="https://example.com" class="dashboard-add-form-input"
+                    aria-label="Website URL" required>
+                <button type="submit" class="dashboard-add-form-button">+ Add URL</button>
+            </form>
+        </section>
+        <section class="dashboard-monitors">
+
+            <div class="dashboard-monitors-header">
+                <div class="dashboard-monitors-info">
+                    <div class="dashboard-monitors-title">
+                        <h2>Your Monitors</h2>
+                        <span>2</span>
+                    </div>
+                    <p>Keep track of your websites in one place.</p>
+                </div>
+                <div class="dashboard-monitors-navigation">
+                    <button type="button" aria-label="Previous Monitor">
+                        &lt;</button>
+                    <button type="button" aria-label="Next Monitor">&gt;</button>
+                </div>
+            </div>
+            <div class="dashboard-monitor-cards">
+                <div class="dashboard-monitor-card">
+                    <div class="dashboard-monitor-header">
+                        <div class="dashboard-monitor-info">
+                            <img src="website.png" alt="website logo">
+                            <div>
+                                <p>github.com</p>
+                                <a href="https://github.com" target="_blank">https://github.com</a>
+                            </div>
+                        </div>
+                        <span class="dashboard-monitor-status dashboard-status-up">UP</span>
+                    </div>
+                    <div class="dashboard-monitor-metric-h">
+                        <div>
+                            <p class="dashboard-metric-label">Uptime</p>
+                            <p class="dashboard-metric-value">99.98%</p>
+                        </div>
+                        <div>
+                            <p class="dashboard-metric-label">Response time</p>
+                            <p class="dashboard-metric-value">142 ms</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-monitor-metric-v">
+                        <div>
+                            <p class="dashboard-metric-label">Last checked</p>
+                            <p class="dashboard-metric-value">18s ago</p>
+                        </div>
+                        <div>
+                            <p class="dashboard-metric-label">Monitoring interval</p>
+                            <p class="dashboard-metric-value">Every 1 minute</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-monitor-history">
+                        <p>Recent uptime history</p>
+                        <div class="dashboard-history-bars">
+                            <span class="dashboard-history-bar up"></span>
+                            <span class="dashboard-history-bar up"></span>
+                            <span class="dashboard-history-bar down"></span>
+                        </div>
+                    </div>
+                    <div class="dashboard-monitor-actions">
+                        <button class="dashboard-edit-button" type="button"><img src="edit.png" alt="">Edit</button>
+                        <button class="dashboard-delete-button" type="button"><img src="delete.png"
+                                alt="">Delete</button>
+                    </div>
+                </div>
+                <div class="dashboard-monitor-card">
+                    <div class="dashboard-monitor-header">
+                        <div class="dashboard-monitor-info">
+                            <img src="website.png" alt="website logo">
+                            <div>
+                                <p>github.com</p>
+                                <a href="https://github.com" target="_blank">https://github.com</a>
+                            </div>
+                        </div>
+                        <span class="dashboard-monitor-status dashboard-status-down">DOWN</span>
+                    </div>
+                    <div class="dashboard-monitor-metric-h">
+                        <div>
+                            <p class="dashboard-metric-label">Uptime</p>
+                            <p class="dashboard-metric-value">99.98%</p>
+                        </div>
+                        <div>
+                            <p class="dashboard-metric-label">Response time</p>
+                            <p class="dashboard-metric-value">142 ms</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-monitor-metric-v">
+                        <div>
+                            <p class="dashboard-metric-label">Last checked</p>
+                            <p class="dashboard-metric-value">18s ago</p>
+                        </div>
+                        <div>
+                            <p class="dashboard-metric-label">Monitoring interval</p>
+                            <p class="dashboard-metric-value">Every 1 minute</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-monitor-history">
+                        <p>Recent uptime history</p>
+                        <div class="dashboard-history-bars">
+                            <span class="dashboard-history-bar up"></span>
+                            <span class="dashboard-history-bar down"></span>
+                            <span class="dashboard-history-bar down"></span>
+                        </div>
+                    </div>
+                    <div class="dashboard-monitor-actions">
+                        <button class="dashboard-edit-button" type="button"><img src="edit.png" alt="">Edit</button>
+                        <button class="dashboard-delete-button" type="button"><img src="delete.png"
+                                alt="">Delete</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
