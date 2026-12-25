@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/login.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="navbar">
+        <div class="logo">
+          <img src="logo.svg" alt="PulseCheck Logo" /> <span>PulseCheck</span>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="Login-box">
+        <div class="Login-header">
+          <h2>Log in to PulseCheck</h2>
+          <div class="Login-subheader">
+            Enter your credentials to view your monitors.
+          </div>
+        </div>
+        <form class="Login-form">
+          <div class="Login-email">
+            <label for="email" class="email-label">Email address</label>
+            <input
+              placeholder="you@company.com"
+              type="email"
+              class="Login-email-input"
+              required
+            />
+          </div>
+          <div class="Login-password">
+            <label for="password" class="password-label">Password</label>
+            <input
+              placeholder="******"
+              type="password"
+              class="Login-password-input"
+            />
+            </div>
+            <button type="submit" class="Login-button">Log In</button>
+          
+        </form>
+        <div class="Login-signup-link">
+          <span class="Login-footer">Don't have an account?</span>
+          <span class="Login-signup">Sign up</span>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

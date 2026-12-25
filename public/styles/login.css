@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f4f5;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  display:flex;
+  flex-direction: column;
+}
+.header {
+  padding: 16px;
+  background-color: white;
+}
+.logo {
+  margin-left: 32px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+main{
+    flex:1;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.Login-box{
+    border: #e4e4e7 solid 1px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 32px;
+    width: 340px;
+    max-width:100%;
+
+
+}
+.Login-form{
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+    border-bottom: #d4d4d8 1px solid;
+    padding-bottom: 12px;
+
+}
+.Login-subheader{
+    font-size: 12px;
+    color: #52525b;
+}
+.Login-signup-link{
+    font-size: 12px;
+    color: #52525b;
+    text-align: center;
+    padding-top: 12px;
+}
+.Login-header{
+    padding-bottom: 24px;
+    gap: 4px;
+    display: flex;
+    flex-direction: column;
+}
+.Login-header h2{
+    font-size: 22px;
+    font-weight: 600;
+}
+.Login-email, .Login-password{
+    display: flex;
+    flex:1;
+    flex-direction: column;
+    font-size:12px;
+    
+}
+.Login-password-input, .Login-email-input, .Login-button{
+    padding:10px 12px;
+    border: 1px #e4e4e7 solid;
+    border-radius: 8px;
+
+}
+.Login-button{
+    background-color: #18181b;
+    color: white;
+    font-weight: 500;
+    cursor:pointer;
+}
+.Login-signup-link{
+    padding-top:20px;
+}
+.Login-signup {
+    color: #18181b;
+    text-decoration: none;
+    font-weight: 500;
+}
+.Login-email, .Login-password {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    gap: 6px;
+}
+@media (max-width: 600px) {
+    main {
+        padding: 16px;
+    }
+
+    .Login-box {
+        width: 100%;
+        max-width: 340px;
+        padding: 24px;
+    }
+
+    .logo {
+        margin-left: 0;
+    }
+
+    .Login-header h2 {
+        font-size: 20px;
+    }
+}
+@media (min-width: 601px) and (max-width: 1200px) {
+    main {
+        padding: 24px;
+    }
+
+    .Login-box {
+        width: 380px;
+        padding: 32px;
+    }
+
+    .logo {
+        margin-left: 16px;
+    }
+}
