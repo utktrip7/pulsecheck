@@ -9,16 +9,19 @@ body {
 }
 .container {
   margin: 0px 60px;
-  background-color: #fafafa;
+  background-color: white;
 }
 header {
   display: flex;
   align-items: center;
-  background-color: orange;
+  /* background-color: orange; */
+  background-color: #fafafa;
   padding: 16px 12px;
 }
 .nav-heading {
   width: 50%;
+  font-size: 15px;
+  color: #18181b;
 }
 .nav-login {
   display: flex;
@@ -30,12 +33,50 @@ header {
   border: none;
   padding: 10px;
   background-color: white;
-  border-radius: 6px
+  border-radius: 6px;
+  font-size: 14px;
 }
 #login:hover {
   background-color: #efeff1;
 }
-#signup{
-    background-color: #18181b;
-    color: white;
+#signup {
+  background-color: #18181b;
+  color: white;
+}
+main {
+  /* background-color: pink; */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.main-heading {
+  margin-top: 24px;
+  font-size: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.main-buttons {
+  display: flex;
+  gap: 12px;
+}
+.main-para {
+  font-size: 20px;
+  color: #52525b;
+  font-size: 16px;
+}
+#getStarted {
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #18181b;
+  color: white;
+  border: none;
+}
+#main-login {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+.main-login:hover {
+  background-color: #efeff1;
 }
