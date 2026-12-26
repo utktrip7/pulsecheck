@@ -192,9 +192,9 @@ h4{
     background-color: white;
     border-radius: 6px;
     padding: 5px 15px;
-    border-color: #999999;
+    border-color: #b0b0b0;
     font-weight: 550;
-    color: #3d3f43;
+    color: #404246;
 
 
 }
@@ -202,4 +202,126 @@ h4{
     display: flex;
     justify-content: center;
     margin-top: 15px;
+}
+.dashboard3{
+    margin: 24px 32px;
+    background-color: white;
+    padding: 24px 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #c6c6c6;
+    border-radius: 10px;
+   
+
+
+
+}
+.secline{
+    margin-top: 10px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 14px;
+    color: #404246;
+    font-weight: 500;
+}
+.dots{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 15px;
+}
+.UH{
+    font-size: 20px;
+    color: #222222;
+}
+
+.greenboxes{
+    width: 100%;
+    display: block;
+    margin-top: 24px;
+    height: auto;
+    
+   
+}
+.greendot{
+    height: 13px;
+    width: 13px;
+    border-radius: 4px;
+    background-color: rgb(34, 175, 34);
+    display: inline-block;
+
+}
+.reddot{
+    height: 13px;
+    width: 13px;
+    border-radius: 4px;
+    background-color: rgb(255, 3, 3);
+    display: inline-block;
+
+}
+.gdot,.rdot{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.sec4{
+    margin-left: 32px;
+    margin-right: 32px;
+}
+.Ih{
+    font-size: 20px;
+    color: #222222;
+}
+
+.analytics-table {
+    width: 100%;
+    border-collapse: separate;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 10px;
+    border-color: #cfcfcf;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    border-spacing: 0;
+    overflow: hidden;
+
+}
+
+.analytics-table thead tr {
+    background-color: transparent;
+}
+
+.analytics-table th {
+    text-align:left;
+    padding: 10px;
+    border-bottom: 1px solid #cfcfcf;
+    font-size: 12px;
+    padding-left: 18px;
+    color: #606369;
+    font-weight: 500;
+}
+.analytics-table td {
+    background-color: white;
+    text-align:left;
+    padding: 10px;
+    padding-left: 18px;
+    font-size: 15px;
+    color: #606369;
+    font-size: 14px;
+}
+.greencircle{
+    display: inline-block;
+    background-color: #dcfce7;
+    color:#166534;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    border: none;
+     padding: 6px 12px;
+}
+.RTT{
+    font-size: 20px;
+    color: #222222;
 }

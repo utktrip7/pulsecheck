@@ -58,7 +58,7 @@
      <div class="dashboard2">
         <div class="RT">
             <div class="RT-info">
-                 <h3>Response Time</h3>
+                 <h3 class="RTT">Response Time</h3>
             <p>HTTP latency measured in milliseconds</p>
             </div>
            
@@ -79,43 +79,41 @@
                 <div>
                     <p>Last 30 days of automated checks</p>
                 </div>
-                <div>
+                <div class="dots">
+                <div class="gdot">
                     <span class="greendot"></span>
                     <p>Operational</p>
                 </div>
-                <div>
+                <div class="rdot">
                     <span class="reddot"></span>
                 <p>Downtime</p>
             </div>
             </div>
-            <div class="greenboxes"></div>
-            <div class="lastlne">
-                <p>30 days ago</p>
-                <p>99.98% uptime</p>
-                <p>Today</p>
+
             </div>
+            <img src="uptime_history_graph (1).svg" alt="green graph" class="greenboxes">
+            
       </div>       
             <div class="sec4">
                 <div class="Ih">
                     <h3>Incident History</h3>
                 </div>
-                <table>
+                <table class="analytics-table">
                     <thead>
                         <tr>
-                            <th>Incident start time</th>
-                            <th>Recovery time</th>
-                            <th>Duration</th>
-                            <th>Current status</th>
+                            <th class="thead">Incident start time</th>
+                            <th class="thead">Recovery time</th>
+                            <th class="thead">Duration</th>
+                            <th class="thead">Current status</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>Dec 18, 2026 · 03:14 UTC</td>
-                            <td>Dec 18, 2026 · 03:19 UTC</td>
-                            <td>5m 12s</td>
-                            <td>
-                                <span class="greencircle"></span>
-                                 Resolved
+                            <td class="tdata">Dec 18, 2026 · 03:14 UTC</td>
+                            <td class="tdata">Dec 18, 2026 · 03:19 UTC</td>
+                            <td class="tdata">5m 12s</td>
+                            <td class="tdata">
+                                 <span class="greencircle">Resolved</span>
 
                             </td>
                         </tr>
