@@ -1,2 +1,2 @@
 # pulsecheck
-Website uptime monitor
+Website uptime monitor.
