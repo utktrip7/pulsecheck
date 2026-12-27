@@ -346,3 +346,17 @@ main {
     flex: 0 0 calc((100% - 20px) / 2);
   }
 }
+.dashboard-logo {
+  text-decoration: none;
+  color: inherit;
+}
+
+.dashboard-monitor-info p a {
+  font-size: inherit;
+  color: #18181b;
+  text-decoration: none;
+}
+
+.dashboard-monitor-info p a:hover {
+  text-decoration: underline;
+}
