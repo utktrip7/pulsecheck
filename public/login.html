@@ -9,9 +9,10 @@
   <body>
     <header class="header">
       <div class="navbar">
-        <div class="logo">
-          <img src="images/logo.svg" alt="PulseCheck Logo" /> <span>PulseCheck</span>
-        </div>
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="PulseCheck Logo" />
+          <span>PulseCheck</span>
+        </a>
       </div>
     </header>
     <main>
@@ -22,10 +23,12 @@
             Enter your credentials to view your monitors.
           </div>
         </div>
-        <form class="Login-form">
+        <form class="Login-form" action="dashboard.html">
           <div class="Login-email">
             <label for="email" class="email-label">Email address</label>
             <input
+              id="email"
+              name="email"
               placeholder="you@company.com"
               type="email"
               class="Login-email-input"
@@ -35,13 +38,14 @@
           <div class="Login-password">
             <label for="password" class="password-label">Password</label>
             <input
+              id="password"
+              name="password"
               placeholder="******"
               type="password"
               class="Login-password-input"
             />
-            </div>
-            <button type="submit" class="Login-button">Log In</button>
-          
+          </div>
+          <button type="submit" class="Login-button">Log In</button>
         </form>
         <div class="Login-signup-link">
           <span class="Login-footer">Don't have an account?</span>

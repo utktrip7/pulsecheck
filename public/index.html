@@ -3,8 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pulsecheck</title>
-    <link rel="stylesheet" href="styles/style.css" />
+    <title>PulseCheck</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Code+Pro:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/landing.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -14,42 +20,116 @@
     />
   </head>
   <body>
-    <div class="container">
-      <header>
-        <div class="nav-heading">PulseCheck</div>
-        <div class="nav-login">
-          <div class="login">
-            <button class="button" id="login">Log In</button>
-          </div>
-          <div class="signup">
-            <button class="button" id="signup">Sign Up</button>
-          </div>
+    <header class="landing-header">
+      <div class="landing-wrap landing-nav">
+        <a href="index.html" class="landing-brand">
+          <i class="fa-solid fa-wave-square"></i> PulseCheck
+        </a>
+        <div class="landing-nav-actions">
+          <a href="login.html" class="landing-btn landing-btn-text">Log In</a>
+          <a href="login.html" class="landing-btn landing-btn-dark">Sign Up</a>
         </div>
-      </header>
-      <main>
-        <div class="main-heading">
-          <p>Know when your</p>
-          <p>website goes down.</p>
-        </div>
-        <div class="main-para">
-          <p>
-            Monitor your websites, track response timesand stay informed
-            whenever something
+      </div>
+    </header>
+    <main>
+      <section class="landing-hero">
+        <div class="landing-wrap">
+          <h1 class="landing-title">Know when your<br />website goes down.</h1>
+          <p class="landing-subtitle">
+            Monitor your websites, track response times and stay informed
+            whenever something goes wrong.
           </p>
-          <p>goes wrong.</p>
-        </div>
-        <div class="main-buttons">
-          <button id="getStarted">
-            <div class="getStarted">
+          <div class="landing-cta">
+            <a href="login.html" class="landing-btn landing-btn-dark">
               Get Started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="login.html" class="landing-btn landing-btn-outline"
+              >Log In</a
+            >
+          </div>
+          <div class="landing-card">
+            <div class="landing-card-header">
+              <div class="landing-card-title">
+                <h2>Your Monitors</h2>
+                <span class="landing-count">4 active</span>
+              </div>
+              <span class="landing-mono-small">Checked every 60s</span>
             </div>
-          </button>
-          <div class="main-login">
-            <button id="main-login">Log In</button>
+            <div class="landing-row">
+              <span class="landing-dot"></span>
+              <span class="landing-site">github.com</span>
+              <span class="landing-pill">UP</span>
+              <span class="landing-uptime">99.99% Uptime</span>
+              <span class="landing-ms">142 ms</span>
+            </div>
+            <div class="landing-row">
+              <span class="landing-dot"></span>
+              <span class="landing-site">myportfolio.dev</span>
+              <span class="landing-pill">UP</span>
+              <span class="landing-uptime">99.95% Uptime</span>
+              <span class="landing-ms">89 ms</span>
+            </div>
+            <div class="landing-row">
+              <span class="landing-dot"></span>
+              <span class="landing-site">api.northstar.io</span>
+              <span class="landing-pill">UP</span>
+              <span class="landing-uptime">99.98% Uptime</span>
+              <span class="landing-ms">214 ms</span>
+            </div>
+            <div class="landing-row">
+              <span class="landing-dot"></span>
+              <span class="landing-site">example.com</span>
+              <span class="landing-pill">UP</span>
+              <span class="landing-uptime">100.00% Uptime</span>
+              <span class="landing-ms">64 ms</span>
+            </div>
           </div>
         </div>
-        <div class="c">c</div>
-      </main>
-    </div>
+      </section>
+      <section class="landing-features">
+        <div class="landing-wrap landing-feature-grid">
+          <div class="landing-feature">
+            <span class="landing-icon"
+              ><i class="fa-solid fa-wave-square"></i
+            ></span>
+            <h3>Automated uptime monitoring</h3>
+            <p>
+              Continuous HTTP checks verify your endpoints around the clock and
+              detect outages within seconds.
+            </p>
+          </div>
+          <div class="landing-feature">
+            <span class="landing-icon"><i class="fa-solid fa-gauge"></i></span>
+            <h3>Response time tracking</h3>
+            <p>
+              Track latency in milliseconds across 24-hour, 7-day, and 30-day
+              windows to spot slowdowns early.
+            </p>
+          </div>
+          <div class="landing-feature">
+            <span class="landing-icon"
+              ><i class="fa-regular fa-envelope"></i
+            ></span>
+            <h3>Email alerts</h3>
+            <p>
+              Receive an immediate email notification the moment a monitor goes
+              down and again when it recovers.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="landing-footer">
+      <div class="landing-wrap landing-footer-row">
+        <a href="index.html" class="landing-footer-brand">
+          <i class="fa-solid fa-wave-square"></i> PulseCheck
+        </a>
+        <nav class="landing-footer-links">
+          <a href="login.html">Log In</a>
+          <a href="login.html">Sign Up</a>
+          <a href="dashboard.html">Dashboard</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
