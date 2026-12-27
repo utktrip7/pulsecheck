@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="100" viewBox="0 0 800 100" fill="none">
+  <rect width="800" height="100" rx="8" fill="#FFFFFF"/>
+
+  <!-- 30-day uptime bars (day 28 = index 27 is downtime) -->
+  <g>
+    <rect x="16.0" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="41.7" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="67.5" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="93.2" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="118.9" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="144.7" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="170.4" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="196.1" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="221.9" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="247.6" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="273.3" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="299.1" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="324.8" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="350.5" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="376.3" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="402.0" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="427.7" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="453.5" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="479.2" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="504.9" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="530.7" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="556.4" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="582.1" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="607.9" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="633.6" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="659.3" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="685.1" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="710.8" y="20" width="21.7" height="32" rx="4" fill="#EF4444"/>
+    <rect x="736.5" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+    <rect x="762.3" y="20" width="21.7" height="32" rx="4" fill="#16A34A"/>
+  </g>
+
+  <!-- Timeline labels -->
+  <g font-family="Source Code Pro, monospace" font-size="12" fill="#71717A">
+    <text x="16" y="76" text-anchor="start">30 days ago</text>
+    <text x="400" y="76" text-anchor="middle">99.98% uptime</text>
+    <text x="784" y="76" text-anchor="end">Today</text>
+  </g>
+</svg>
